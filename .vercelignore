@@ -1,0 +1,4 @@
+.netlify
+screenshots
+report-generation-prompt.md
+*.DS_Store
